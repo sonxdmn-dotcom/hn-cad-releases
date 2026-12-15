@@ -1,0 +1,11 @@
+{
+    "version":  "1.0.2",
+    "tag":  "hncad-v1.0.2",
+    "releasedAtUtc":  "2026-12-15T07:23:50Z",
+    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.2/HNCAD_Setup_v1.0.2.exe",
+    "setupSha256":  "991A779E5D9A8CB06804AFA6FC10122D21E349A87AA581CDA051B561AB441730",
+    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.2/HNCAD_v1.0.2_Bundle.zip",
+    "bundleSha256":  "A604B32D6A361EDD1E58C9FB9B47F839164E235A80729D9FB36EEA7D6E6DD376",
+    "minAcad":  "2019",
+    "notes":  "HNCAD v1.0.2 - Obfuscated + Native Guard + ReleaseKit (net472 + net10)"
+}
