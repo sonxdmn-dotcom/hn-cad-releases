@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.4",
-    "tag":  "hncad-v1.0.4",
-    "releasedAtUtc":  "2026-12-18T08:15:08Z",
-    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.4/HNCAD_Setup_v1.0.4.exe",
-    "setupSha256":  "F4DC8F79BC96A58A168EF8E28D7927EC72468315C16D621ACFA474371660260A",
-    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.4/HNCAD_v1.0.4_Bundle.zip",
-    "bundleSha256":  "D140A0B0EB2BC5E055CA91D5770F0F5AB0346FA6C8133655140A61EE1B740AD0",
+    "version":  "1.0.5",
+    "tag":  "hncad-v1.0.5",
+    "releasedAtUtc":  "2026-12-18T15:26:20Z",
+    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.5/HNCAD_Setup_v1.0.5.exe",
+    "setupSha256":  "0E2A2F1170320705D29854D4BA1DFA7FF98E567EA9AB748D890AD2D4672F2269",
+    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.5/HNCAD_v1.0.5_Bundle.zip",
+    "bundleSha256":  "7D950FF4C995996E46AFCCA6709D1C06DC19B42FC92EDF072B97ED6F1DCF4554",
     "minAcad":  "2019",
-    "notes":  "Phiên bản phát hành HNCAD v1.0.4:\n- Sửa lỗi một số máy AutoCAD 2025 không hiện lệnh; thêm nhật ký khởi động và lệnh HN_DIAG.\n- Hỗ trợ đồng bộ AutoCAD 2019–2024 (.NET 4.7.2), AutoCAD 2025–2026 (.NET 8) và AutoCAD 2027 (.NET 10).\n- Cài đặt mác bê tông theo 3 hạng mục công trình (Phần ngầm / Phần thân / Cấu kiện phụ) trong HN_ABV và lưu mác trực tiếp trên khung cấu kiện."
+    "notes":  "HNCAD v1.0.5\n- Them lenh Dau chi (HN_DAUCHI / DC): doi kieu dau ghi chu thep mui ten / cham tron / gach xien, chinh co, quet doi ban ve\n- Them lenh Kiem dai (HN_KIEMDAI / KD): ra loi thep dai toan ban ve\n- HN_SUATEXT sua truc tiep chu Dim / MLeader\n- Dem thep rai theo buoc lam tron len (buoc thuc khong vuot buoc thiet ke); tru uon 2d thong nhat\n- Du toan an cua mong co dong thep, doi chieu duoc voi HN_TKT\n- Vach pick tu CAD: duong pick la duong tim, be day theo o Day vach\n- Dam bo: b \u003c= 130 moi dung 1 lop + neo U; b \u003e 130 bat buoc 2 lop + dai kin\n- Sua giao dien Cau thang va hop Thong tin cot thep"
 }
