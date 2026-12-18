@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.2",
-    "tag":  "hncad-v1.0.2",
-    "releasedAtUtc":  "2026-12-15T07:23:50Z",
-    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.2/HNCAD_Setup_v1.0.2.exe",
-    "setupSha256":  "991A779E5D9A8CB06804AFA6FC10122D21E349A87AA581CDA051B561AB441730",
-    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.2/HNCAD_v1.0.2_Bundle.zip",
-    "bundleSha256":  "A604B32D6A361EDD1E58C9FB9B47F839164E235A80729D9FB36EEA7D6E6DD376",
+    "version":  "1.0.4",
+    "tag":  "hncad-v1.0.4",
+    "releasedAtUtc":  "2026-12-18T08:15:08Z",
+    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.4/HNCAD_Setup_v1.0.4.exe",
+    "setupSha256":  "F4DC8F79BC96A58A168EF8E28D7927EC72468315C16D621ACFA474371660260A",
+    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.4/HNCAD_v1.0.4_Bundle.zip",
+    "bundleSha256":  "D140A0B0EB2BC5E055CA91D5770F0F5AB0346FA6C8133655140A61EE1B740AD0",
     "minAcad":  "2019",
-    "notes":  "HNCAD v1.0.2 - Obfuscated + Native Guard + ReleaseKit (net472 + net10)"
+    "notes":  "Phiên bản phát hành HNCAD v1.0.4:\n- Sửa lỗi một số máy AutoCAD 2025 không hiện lệnh; thêm nhật ký khởi động và lệnh HN_DIAG.\n- Hỗ trợ đồng bộ AutoCAD 2019–2024 (.NET 4.7.2), AutoCAD 2025–2026 (.NET 8) và AutoCAD 2027 (.NET 10).\n- Cài đặt mác bê tông theo 3 hạng mục công trình (Phần ngầm / Phần thân / Cấu kiện phụ) trong HN_ABV và lưu mác trực tiếp trên khung cấu kiện."
 }
