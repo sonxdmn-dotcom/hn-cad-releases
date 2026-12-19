@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.6",
-    "tag":  "hncad-v1.0.6",
-    "releasedAtUtc":  "2026-12-19T10:27:49Z",
-    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.6/HNCAD_Setup_v1.0.6.exe",
-    "setupSha256":  "BD5BA1270B32877B567592B0384366778FBD412E3FF99800B072EEC3C48125DD",
-    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.6/HNCAD_v1.0.6_Bundle.zip",
-    "bundleSha256":  "B495EDEFB2FF90D8D1D967FDC326E63263C964316B1B22E7FC73E6CCC10B956E",
+    "version":  "1.0.7",
+    "tag":  "hncad-v1.0.7",
+    "releasedAtUtc":  "2026-12-19T12:16:14Z",
+    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.7/HNCAD_Setup_v1.0.7.exe",
+    "setupSha256":  "A67D5EE14E4171E1B55C3DC5C24C0F55C6A5909C6D8519EACF65B8FD12B724A3",
+    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.7/HNCAD_v1.0.7_Bundle.zip",
+    "bundleSha256":  "E35426082BD4F76DCA20384465F3951C7D40058B6E9A1C6C0F81803C4B93C160",
     "minAcad":  "2019",
-    "notes":  "HNCAD v1.0.5 — DANH SÁCH CẬP NHẬT\n\n1. Cầu thang BTCT (HN_THANGBO)\n- Chuẩn hóa cấu tạo bản thang \u0026 chiếu nghỉ theo TCVN 5574:2018 (cả 2 phương án: có dầm chiếu nghỉ PA1 và không dầm chiếu nghỉ PA2).\n\n2. Dầm nhiều nhịp (HN_VEDAM) \u0026 Mặt cắt dầm (HN_MCDAM)\n- HN_VEDAM: mặc định neo thép lớp trên gối biên bẻ gọn trong chiều cao h dầm (không đâm xuống cột); bổ sung tùy chọn 3 chế độ ở Tab 3 (Bẻ gọn trong h dầm / Neo sâu xuống cột đủ Lan / Cắt thẳng).\n- HN_MCDAM: bổ sung 3 chế độ vị trí sàn (Sàn bằng đỉnh dầm / Sàn hạ cốt Δh cho WC-ban công / Sàn bằng đáy dầm — dầm nổi); Dim đứng 2 tầng giãn cách rộng, đầy đủ từng đoạn không dính chữ.\n- Dầm bo: b ≤ 130 dùng 1 lớp + neo U; b \u003e 130 bắt buộc 2 lớp + đai kín.\n\n\n5. Tiện ích, Kiểm tra \u0026 Thống kê (HN_TKT)\n- Thêm lệnh Kiểm tag thép (HN_KIEMTAG), Đầu chỉ ghi chú (HN_DAUCHI / DC), Kiểm đai (HN_KIEMDAI / KD), Dim định vị cột (HN_DIMCOT / DCO).\n- HN_SUATEXT sửa trực tiếp chữ Dim / MLeader; bộ đặt tag dùng chung RebarTagLayout chống chồng bóng, né trục/dim/cao độ và không cắt leader.\n- Bảng TK (HN_TKT) hiển thị SL + nguồn SL (theo MB), cột Diễn giải SL/1CK, hết lỗi ô trắng ký tự."
+    "notes":  "HNCAD v1.0.7 — DANH SÁCH CẬP NHẬT\n\n1. Sửa lỗi HN_SUACK \u0026 Tương thích dữ liệu cũ\n- Sửa lỗi HN_SUACK không mở được Cột/Móng vẽ bằng bản cũ (v1.0.2–v1.0.6); dữ liệu cũ tự chuyển đổi khi sửa.\n- Chặn làm rối toàn bộ kiểu tuần tự hoá (enum/tie/settings) và tự động kiểm tra trước khi phát hành.\n\n2. Sàn BTCT (HN_THEPSAN) \u0026 Vẽ thép sàn thủ công (HN_THEPSAN_TC / TSAN)\n- Pick Tim–Cột–Dầm đọc đủ các loại dầm phổ biến (Line, Polyline, Mline, AEC_WALL, Block, Region, Proxy); đường bao sàn không bị bẻ thành nét dầm lẻ; tự tạo ô công-xôn ngoài dầm biên.\n- Pick Sê nô hỗ trợ vùng không chữ nhật (chữ U / chữ L hở hoặc kín), tự tách dải ngoài khung dầm và không ghi đè ô sàn bên trong.\n- Bổ sung công cụ Vẽ thép sàn thủ công (HN_THEPSAN_TC / TSAN): chọn loại thép (Thép thẳng / Thép mũ / Thép móc 90°–135°–180°), vẽ 1–2 phương, đổi loại thép, đánh số thứ tự, Dim thép sàn và đồng bộ HN_TKT.\n\n3. Dầm nhiều nhịp (HN_VEDAM), Mặt cắt dầm (HN_MCDAM) \u0026 Bộ cài đặt\n- HN_VEDAM: mặc định neo thép lớp trên gối biên bẻ gọn trong chiều cao h dầm; tùy chọn 3 chế độ ở Tab 3.\n- HN_MCDAM: bổ sung 3 chế độ vị trí sàn (Sàn bằng đỉnh dầm / Sàn hạ cốt Δh / Sàn bằng đáy dầm — dầm nổi) + Dim đứng 2 tầng giãn cách rộng.\n- Bộ cài đặt HNCAD Setup nền trắng mới: mở thư mục, Zalo nhóm, Website, Gỡ cài đặt sạch hoàn toàn."
 }
