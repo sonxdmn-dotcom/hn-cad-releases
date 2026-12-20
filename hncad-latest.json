@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.7",
-    "tag":  "hncad-v1.0.7",
-    "releasedAtUtc":  "2026-12-19T12:16:14Z",
-    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.7/HNCAD_Setup_v1.0.7.exe",
-    "setupSha256":  "A67D5EE14E4171E1B55C3DC5C24C0F55C6A5909C6D8519EACF65B8FD12B724A3",
-    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.7/HNCAD_v1.0.7_Bundle.zip",
-    "bundleSha256":  "E35426082BD4F76DCA20384465F3951C7D40058B6E9A1C6C0F81803C4B93C160",
+    "version":  "1.0.8",
+    "tag":  "hncad-v1.0.8",
+    "releasedAtUtc":  "2026-12-20T10:19:36Z",
+    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.8/HNCAD_Setup_v1.0.8.exe",
+    "setupSha256":  "57D9894A81939177B6F5263215C9D8460E915C9B3082EFA437E68E38C9A5E4CD",
+    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.8/HNCAD_v1.0.8_Bundle.zip",
+    "bundleSha256":  "87FDC2CFC0E167EDBC82F9BA2824BF00D2DC74EB47DA5C831293F8512DE271DF",
     "minAcad":  "2019",
-    "notes":  "HNCAD v1.0.7 — DANH SÁCH CẬP NHẬT\n\n1. Sửa lỗi HN_SUACK \u0026 Tương thích dữ liệu cũ\n- Sửa lỗi HN_SUACK không mở được Cột/Móng vẽ bằng bản cũ (v1.0.2–v1.0.6); dữ liệu cũ tự chuyển đổi khi sửa.\n- Chặn làm rối toàn bộ kiểu tuần tự hoá (enum/tie/settings) và tự động kiểm tra trước khi phát hành.\n\n2. Sàn BTCT (HN_THEPSAN) \u0026 Vẽ thép sàn thủ công (HN_THEPSAN_TC / TSAN)\n- Pick Tim–Cột–Dầm đọc đủ các loại dầm phổ biến (Line, Polyline, Mline, AEC_WALL, Block, Region, Proxy); đường bao sàn không bị bẻ thành nét dầm lẻ; tự tạo ô công-xôn ngoài dầm biên.\n- Pick Sê nô hỗ trợ vùng không chữ nhật (chữ U / chữ L hở hoặc kín), tự tách dải ngoài khung dầm và không ghi đè ô sàn bên trong.\n- Bổ sung công cụ Vẽ thép sàn thủ công (HN_THEPSAN_TC / TSAN): chọn loại thép (Thép thẳng / Thép mũ / Thép móc 90°–135°–180°), vẽ 1–2 phương, đổi loại thép, đánh số thứ tự, Dim thép sàn và đồng bộ HN_TKT.\n\n3. Dầm nhiều nhịp (HN_VEDAM), Mặt cắt dầm (HN_MCDAM) \u0026 Bộ cài đặt\n- HN_VEDAM: mặc định neo thép lớp trên gối biên bẻ gọn trong chiều cao h dầm; tùy chọn 3 chế độ ở Tab 3.\n- HN_MCDAM: bổ sung 3 chế độ vị trí sàn (Sàn bằng đỉnh dầm / Sàn hạ cốt Δh / Sàn bằng đáy dầm — dầm nổi) + Dim đứng 2 tầng giãn cách rộng.\n- Bộ cài đặt HNCAD Setup nền trắng mới: mở thư mục, Zalo nhóm, Website, Gỡ cài đặt sạch hoàn toàn."
+    "notes":  "HNCAD v1.0.8 — DANH SÁCH CẬP NHẬT\n\n1. Quét Mặt bằng \u0026 Nhận diện Kết cấu (HN_QUETDAM, HN_MB_DAM, HN_DUAN)\n2. Vẽ Dầm (HN_VEDAM)\n3. Sàn BTCT \u0026 Mặt cắt Sàn (HN_THEPSAN, HN_MCSAN)\n4. Thư viện Hình dạng Thép, Thông tin Thép \u0026 Bảng Thống kê (HN_TTTHEP, HN_HUTTHEP, HN_CHUYENDANG, HN_TKT)"
 }
