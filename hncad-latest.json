@@ -1,11 +1,219 @@
 {
-    "version":  "1.0.8",
-    "tag":  "hncad-v1.0.8",
-    "releasedAtUtc":  "2026-12-20T10:19:36Z",
-    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.8/HNCAD_Setup_v1.0.8.exe",
-    "setupSha256":  "57D9894A81939177B6F5263215C9D8460E915C9B3082EFA437E68E38C9A5E4CD",
-    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.8/HNCAD_v1.0.8_Bundle.zip",
-    "bundleSha256":  "87FDC2CFC0E167EDBC82F9BA2824BF00D2DC74EB47DA5C831293F8512DE271DF",
+    "version":  "1.0.9",
+    "tag":  "hncad-v1.0.9",
+    "releasedAtUtc":  "2026-12-21T15:16:12Z",
+    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.9/HNCAD_Setup_v1.0.9.exe",
+    "setupSha256":  "42373737CA24FC7BFA949229012E8EEB4982963EBCB9DE18B96E0CA57162872D",
+    "setupSize":  14364160,
+    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.9/HNCAD_v1.0.9_Bundle.zip",
+    "bundleSha256":  "AD43B9F9859820CBEA41FE7D882DEF21BDEDA22352A56EEC6D6F812B1D2A9AD0",
+    "bundleSize":  14334249,
     "minAcad":  "2019",
-    "notes":  "HNCAD v1.0.8 — DANH SÁCH CẬP NHẬT\n\n1. Quét Mặt bằng \u0026 Nhận diện Kết cấu (HN_QUETDAM, HN_MB_DAM, HN_DUAN)\n2. Vẽ Dầm (HN_VEDAM)\n3. Sàn BTCT \u0026 Mặt cắt Sàn (HN_THEPSAN, HN_MCSAN)\n4. Thư viện Hình dạng Thép, Thông tin Thép \u0026 Bảng Thống kê (HN_TTTHEP, HN_HUTTHEP, HN_CHUYENDANG, HN_TKT)"
+    "notes":  "HNCAD v1.0.9 — DANH SÁCH CẬP NHẬT\n\nGán Mặt bằng móng (HN_GANMB): tinh gọn còn 2 chế độ (Quét cột có sẵn 3 bước \u0026 Đặt tự do gõ số xoay góc); tự đặt trùng tâm cổ cột và xoay theo phương cột MB; chép đúng chi tiết móng đơn/đôi/cọc/băng; hatch lót thưa, nhãn ngang, dim ngoài bao lót (móng đôi đủ dim tổng rộng \u0026 3 đoạn qua 2 trục).\nCột \u0026 Trụ cấy (HN_VECOT): gộp gọn cấu hình chân cột (móng/dầm thường/dầm chuyển/sàn) và đỉnh cột; đồng bộ tag D9 theo hình vẽ thực tế; block cao độ động lật 2 chiều HNCAD_CAODO_D \u0026 lệnh HN_SUACAODO.\nMặt bằng \u0026 Sàn (HN_NHANDIENMB, HN_THEPSAN): nhận diện mặt bằng 1 lệnh (NDMB), tách hệ layer mặt bằng ByLayer; tối ưu preview hệ dầm \u0026 vẽ dầm tay; bố trí hàng tag/dim mặt cắt sàn chuẩn, chân vịt đỡ mũ  tương thích bản vẽ v1.0.8.\nThư viện thép \u0026 Thống kê (HN_TKT, HN_CHUYENDANG): đồng bộ mã hình dạng Dn theo chiều uốn thực tế; thép tròn trơn có uốn chuẩn móc 180° (60 mm/đầu).\nSửa lỗi \u0026 Ổn định: sửa lỗi eKeyNotFound móng băng, lỗi hatch lót bị đặc, tối ưu đo bề rộng chữ giảm đè dim/tag; hỗ trợ AutoCAD 2020–2027 (.NET 4.7.2 / .NET 8 / .NET 10).",
+    "files":  {
+                  "net10":  [
+                                {
+                                    "path":  "ClosedXML.dll",
+                                    "size":  1622528,
+                                    "sha256":  "EE486CD320CD25DE70E9C210B437F4038FB6BF6EFEF411FD118F99D5C9A14806"
+                                },
+                                {
+                                    "path":  "ClosedXML.Parser.dll",
+                                    "size":  188416,
+                                    "sha256":  "D63C63B69EE1EEF7DCBA04084B36564BF2D3FC7897C63365D4AEA1659D3980F8"
+                                },
+                                {
+                                    "path":  "DocumentFormat.OpenXml.dll",
+                                    "size":  6349424,
+                                    "sha256":  "5A0C237A7467DDE85BCE402D124B7A07777531607837EB59EE62A9A79905FF43"
+                                },
+                                {
+                                    "path":  "DocumentFormat.OpenXml.Framework.dll",
+                                    "size":  471152,
+                                    "sha256":  "DDAE1F34E78971A731193E459C3AED54314F93A54D51C2457E12CCC169BF5663"
+                                },
+                                {
+                                    "path":  "ExcelNumberFormat.dll",
+                                    "size":  30720,
+                                    "sha256":  "D7C45B8E4E1027831E2FC8CDF941FAF51D28A66FEACFCAAA737DA73262E7B507"
+                                },
+                                {
+                                    "path":  "HNCAD.deps.json",
+                                    "size":  4575,
+                                    "sha256":  "F7E5431E42FACA7C91C98588C283A931183E4BE79E72502B7F0CB42312E91ABC"
+                                },
+                                {
+                                    "path":  "HNCAD.dll",
+                                    "size":  5263872,
+                                    "sha256":  "42D74C72669B6078FE04CCCF0C7A6AB9F2E63D119F72AE13128DD78835481F12"
+                                },
+                                {
+                                    "path":  "HNCAD.Guard.dll",
+                                    "size":  122368,
+                                    "sha256":  "2A1456BF314D87250F98518CF97209183AF7D22A90A2148F18608D063D8CE678"
+                                },
+                                {
+                                    "path":  "RBush.dll",
+                                    "size":  34304,
+                                    "sha256":  "BEC6872C8B012C7940D1E13CE4B2B8287DFA7EADF330339016F52935F39C3302"
+                                },
+                                {
+                                    "path":  "SixLabors.Fonts.dll",
+                                    "size":  1135616,
+                                    "sha256":  "E1E2F107E7C78FB859F1B23383107A125ACD8B3A7470140850DAA6F6F6C45D9F"
+                                }
+                            ],
+                  "net8":  [
+                               {
+                                   "path":  "ClosedXML.dll",
+                                   "size":  1622528,
+                                   "sha256":  "EE486CD320CD25DE70E9C210B437F4038FB6BF6EFEF411FD118F99D5C9A14806"
+                               },
+                               {
+                                   "path":  "ClosedXML.Parser.dll",
+                                   "size":  188416,
+                                   "sha256":  "D63C63B69EE1EEF7DCBA04084B36564BF2D3FC7897C63365D4AEA1659D3980F8"
+                               },
+                               {
+                                   "path":  "DocumentFormat.OpenXml.dll",
+                                   "size":  6349424,
+                                   "sha256":  "5A0C237A7467DDE85BCE402D124B7A07777531607837EB59EE62A9A79905FF43"
+                               },
+                               {
+                                   "path":  "DocumentFormat.OpenXml.Framework.dll",
+                                   "size":  471152,
+                                   "sha256":  "DDAE1F34E78971A731193E459C3AED54314F93A54D51C2457E12CCC169BF5663"
+                               },
+                               {
+                                   "path":  "ExcelNumberFormat.dll",
+                                   "size":  30720,
+                                   "sha256":  "D7C45B8E4E1027831E2FC8CDF941FAF51D28A66FEACFCAAA737DA73262E7B507"
+                               },
+                               {
+                                   "path":  "HNCAD.deps.json",
+                                   "size":  4573,
+                                   "sha256":  "F32A75462811667138B2864912FD331F94A175DD4B0A729C56EBD9EDBD1037B8"
+                               },
+                               {
+                                   "path":  "HNCAD.dll",
+                                   "size":  5253120,
+                                   "sha256":  "6FE1B95973277637A69B2CDDAEEB470FF3572EA7017F7A4007D289B0A230365E"
+                               },
+                               {
+                                   "path":  "HNCAD.Guard.dll",
+                                   "size":  122368,
+                                   "sha256":  "2A1456BF314D87250F98518CF97209183AF7D22A90A2148F18608D063D8CE678"
+                               },
+                               {
+                                   "path":  "RBush.dll",
+                                   "size":  34304,
+                                   "sha256":  "BEC6872C8B012C7940D1E13CE4B2B8287DFA7EADF330339016F52935F39C3302"
+                               },
+                               {
+                                   "path":  "SixLabors.Fonts.dll",
+                                   "size":  1135616,
+                                   "sha256":  "E1E2F107E7C78FB859F1B23383107A125ACD8B3A7470140850DAA6F6F6C45D9F"
+                               }
+                           ],
+                  "net472":  [
+                                 {
+                                     "path":  "ClosedXML.dll",
+                                     "size":  1631232,
+                                     "sha256":  "261D7451212E23DCC4536FE5BC2E8F70907B41D02B6D4DC23C43D8E1C5CB57FE"
+                                 },
+                                 {
+                                     "path":  "ClosedXML.Parser.dll",
+                                     "size":  188416,
+                                     "sha256":  "41773F5F1A59E0EDB58B07AA462485253CD32E68866DA7690A0CC04465BAFEB1"
+                                 },
+                                 {
+                                     "path":  "DocumentFormat.OpenXml.dll",
+                                     "size":  6351712,
+                                     "sha256":  "BB6A988DCC8DC1C73F3CAECCFEEAC63D44FAAC051DA8A8494664A4C69D174200"
+                                 },
+                                 {
+                                     "path":  "DocumentFormat.OpenXml.Framework.dll",
+                                     "size":  476000,
+                                     "sha256":  "D22ED8044CB3F50B608CDF6D2B0B52B477524A87CEDEE3E9FED332C531E2EA79"
+                                 },
+                                 {
+                                     "path":  "ExcelNumberFormat.dll",
+                                     "size":  30208,
+                                     "sha256":  "03CCC71A42833102EF54AE9ECF39D9D62C0491C17359AA37D1D2EF0EC7397D04"
+                                 },
+                                 {
+                                     "path":  "HNCAD.dll",
+                                     "size":  4882944,
+                                     "sha256":  "6624E725029C47B93CC78AC76B3366A58C31522FADF7CE960030EA9EF1161764"
+                                 },
+                                 {
+                                     "path":  "HNCAD.Guard.dll",
+                                     "size":  122368,
+                                     "sha256":  "2A1456BF314D87250F98518CF97209183AF7D22A90A2148F18608D063D8CE678"
+                                 },
+                                 {
+                                     "path":  "Microsoft.Bcl.HashCode.dll",
+                                     "size":  23424,
+                                     "sha256":  "76B1260CE747A317E9B514433B89A81B038411FCABDDC6F9C7DBABB0742D8B81"
+                                 },
+                                 {
+                                     "path":  "RBush.dll",
+                                     "size":  59392,
+                                     "sha256":  "6C39C028A78017B89C444615933FC1D0D1265DA7B27AF45DDD5B8FF4228AC938"
+                                 },
+                                 {
+                                     "path":  "SixLabors.Fonts.dll",
+                                     "size":  1142272,
+                                     "sha256":  "3D811D1C37A1F0E17F365F00603029EB53E240526537E2CD99FE4227AABF36AA"
+                                 },
+                                 {
+                                     "path":  "System.Buffers.dll",
+                                     "size":  20856,
+                                     "sha256":  "ACCCCFBE45D9F08FFEED9916E37B33E98C65BE012CFFF6E7FA7B67210CE1FEFB"
+                                 },
+                                 {
+                                     "path":  "System.Memory.dll",
+                                     "size":  141184,
+                                     "sha256":  "8E76318E8B06692ABF7DAB1169D27D15557F7F0A34D36AF6463EFF0FE21213C7"
+                                 },
+                                 {
+                                     "path":  "System.Numerics.Vectors.dll",
+                                     "size":  115856,
+                                     "sha256":  "1D3EF8698281E7CF7371D1554AFEF5872B39F96C26DA772210A33DA041BA1183"
+                                 },
+                                 {
+                                     "path":  "System.Runtime.CompilerServices.Unsafe.dll",
+                                     "size":  16968,
+                                     "sha256":  "92D535DD1653250DA662C3A5B92943C8030651176C81A509CD74E2B4BEC26CFF"
+                                 }
+                             ]
+              },
+    "coreZip":  {
+                    "net10":  {
+                                  "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.9/HNCAD_v1.0.9_core_net10.zip",
+                                  "size":  1901808,
+                                  "sha256":  "669CF27DD164CDDE7C91AFF4B59C27E19E88CB5681F337E2A40634190591C042",
+                                  "files":  [
+                                                "HNCAD.deps.json",
+                                                "HNCAD.dll"
+                                            ]
+                              },
+                    "net8":  {
+                                 "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.9/HNCAD_v1.0.9_core_net8.zip",
+                                 "size":  1896535,
+                                 "sha256":  "A8E5DB99211208290B4E0E305B73F73E3A310F3077AA35DA168410A27D6DFF14",
+                                 "files":  [
+                                               "HNCAD.deps.json",
+                                               "HNCAD.dll"
+                                           ]
+                             },
+                    "net472":  {
+                                   "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v1.0.9/HNCAD_v1.0.9_core_net472.zip",
+                                   "size":  1818677,
+                                   "sha256":  "1614C0077EC56C20CBFF3CAD3CA762105518B58C1E46312A58BAC530D773DAAB",
+                                   "files":  [
+                                                 "HNCAD.dll"
+                                             ]
+                               }
+                }
 }
