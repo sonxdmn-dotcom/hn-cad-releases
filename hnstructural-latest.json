@@ -1,0 +1,9 @@
+{
+    "version":  "3.26.0",
+    "tag":  "hnstructural-v3.26.0",
+    "releasedAtUtc":  "2026-12-27T01:52:49Z",
+    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hnstructural-v3.26.0/HNStructural_Setup_v3.26.0.exe",
+    "setupSha256":  "71DCC13BFE5A26D634AEEE498AAA906CF2ABE20D7F07D122A5E6A496C45E37DD",
+    "setupSize":  2597888,
+    "notes":  "HNStructural 3.26 — bản phát hành đầu tiên\r\n\r\nCó gì trong bản này\r\n- Tải trọng theo TCVN 2737:2023: gió tra theo địa danh hành chính mới, hoạt tải, tường, tổ hợp. Động đất theo TCVN 9386-1:2025.\r\n- Dựng mô hình ETABS từ mặt bằng HNCAD hoặc từ bảng nhịp; gán tải, tổ hợp và chạy phân tích ngay từ phần mềm.\r\n- Móng đơn, móng băng, móng bè, móng cọc; phần mềm so sánh và đề xuất phương án.\r\n- Dầm, sàn, cột, vách, cầu thang theo TCVN 5574:2018; chỉ ra cấu kiện chưa đạt và gợi ý tiết diện.\r\n- Xuất bảng tính Excel có công thức, thuyết minh Word và dữ liệu cho HNCAD vẽ chi tiết.\r\n- Năm công trình mẫu để làm quen.\r\n\r\nYêu cầu\r\n- Windows 10 hoặc 11 (64 bit). ETABS 22 để nối mô hình; phần tính theo số liệu nhập không cần ETABS.\r\n- Cần mã bản quyền để xuất hồ sơ và làm việc với ETABS."
+}
