@@ -1,9 +1,9 @@
 {
-    "version":  "3.27.0",
-    "tag":  "hnstructural-v3.27.0",
-    "releasedAtUtc":  "2026-12-27T10:32:58Z",
-    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hnstructural-v3.27.0/HNStructural_Setup_v3.27.0.exe",
-    "setupSha256":  "021FE209D62F99B3275389DFE51E29207147E0319679405CCDE1FD6C9BF08F4E",
-    "setupSize":  2791936,
-    "notes":  "HNStructural 3.27\n\nMới\n- Nhận khung thép từ HN-Frame và dàn thép từ HN-Truss, dựng thẳng mô hình ETABS: thanh vát, thép góc đôi, ống, thép hình; đủ mọi bước khung.\n- Tự gán tĩnh tải mái, hoạt tải mái, gió theo TCVN 2737:2023 cho mái hai dốc, mái một dốc, mái vòm và mái bằng (gió ngang, gió dọc, áp lực trong nhà) và lập tổ hợp.\n- Chạy phân tích ngay sau khi dựng, đối chiếu phản lực đáy với tổng tải đã gán cho từng mẫu tải.\n- Kiểm từng thanh theo TCVN 5575:2024 với mọi tổ hợp: bền, cắt, ổn định trong và ngoài mặt phẳng, ổn định cục bộ bụng và cánh, độ mảnh, chuyển vị. Chiều dài tính toán của khung lấy từ phân tích ổn định cả khung.\n- Xuất thuyết minh Word phần thép: tải trọng, hình từng mẫu gió, tổ hợp, phép tính thanh bất lợi nhất của mỗi loại, phản lực chân cột.\n- Xuất Excel có công thức cho từng thanh, phản lực chân cột, nội lực liên kết; trả kết quả về HN-Frame, HN-Truss qua tệp _ketqua_thep.hnkc.\n\nYêu cầu\n- Windows 10 hoặc 11 (64 bit). ETABS 22 để nối mô hình; phần tính theo số liệu nhập không cần ETABS.\n- Cần mã bản quyền để xuất hồ sơ và làm việc với ETABS.\n- Kết nối khung thép: HN-Frame 1.42 trở lên; kết nối dàn thép: HN-Truss 1.1 trở lên."
+    "version":  "0.0.0",
+    "tag":  "",
+    "releasedAtUtc":  "",
+    "setupUrl":  "",
+    "setupSha256":  "",
+    "setupSize":  0,
+    "notes":  "HNStructural la phan mem ho tro giai doan dau, tang kem goi he sinh thai HN_STRUCT. Ban cai se phat hanh sau."
 }
