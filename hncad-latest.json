@@ -1,13 +1,13 @@
 {
-    "version":  "2.0.14",
-    "tag":  "hncad-v2.0.14",
-    "releasedAtUtc":  "2026-12-29T05:26:16Z",
-    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.14/HNCAD_Setup_v2.0.14.exe",
-    "setupSha256":  "9A4390D14BE813BA6B12B372AC411D4206E65B6720A693E01EA211273F6D2526",
-    "setupSize":  26839552,
-    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.14/HNCAD_v2.0.14_Bundle.zip",
-    "bundleSha256":  "89008F75878ED360ED54B93C70C3510AD485B458BEFA19179C2D3171B0708EB8",
-    "bundleSize":  26809595,
+    "version":  "2.0.15",
+    "tag":  "hncad-v2.0.15",
+    "releasedAtUtc":  "2026-12-29T09:20:14Z",
+    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.15/HNCAD_Setup_v2.0.15.exe",
+    "setupSha256":  "B8A5FD1596CD39AEBA72031ADFDE82883D62A1DD01B55C88682B3B5A8D64A8F7",
+    "setupSize":  27054080,
+    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.15/HNCAD_v2.0.15_Bundle.zip",
+    "bundleSha256":  "6BBE27E5F4E3EC2C65DEEF49BF58E44BB5480266F7E04396FF846B92C98009D8",
+    "bundleSize":  27022034,
     "minAcad":  "2019",
     "files":  {
                   "net10":  [
@@ -39,12 +39,12 @@
                                 {
                                     "path":  "HNCAD.deps.json",
                                     "size":  4577,
-                                    "sha256":  "53229FF292E059641231FB7B62E7AB0C8BD806860D83A306DEFBE252C64365AD"
+                                    "sha256":  "24BDA9B154562B192031C2616AEC618C72480A871A70339E8BDD5370C6FA1971"
                                 },
                                 {
                                     "path":  "HNCAD.dll",
-                                    "size":  6863872,
-                                    "sha256":  "DBF505D15307E7832A7FA81174DD00A9F617E8780FB8DC15046E4483EE4170E6"
+                                    "size":  7041536,
+                                    "sha256":  "C1F7AE9FC49D50235E31013E645B6596A181FD381BEC656E2E3F88ADABCE23EB"
                                 },
                                 {
                                     "path":  "HNCAD.Guard.dll",
@@ -91,12 +91,12 @@
                                {
                                    "path":  "HNCAD.deps.json",
                                    "size":  4575,
-                                   "sha256":  "FFBE9A6EB12067EF73206082FF462CEA43FFBA5CD9FC0B23A61DE27EDA6EADD2"
+                                   "sha256":  "2F137DE35D580CFC66D12E29EB46F2776BFA23BFADDC20282C62D518CB2B1D61"
                                },
                                {
                                    "path":  "HNCAD.dll",
-                                   "size":  6853120,
-                                   "sha256":  "2DC3E9A194ACA3D0434485FA188795337462BEE21D8D2948F00CA297536753E7"
+                                   "size":  7030272,
+                                   "sha256":  "D0455DD65DB174FD8454E4B7732557EB0DF9E0A60673578AB7769AF1284B75BD"
                                },
                                {
                                    "path":  "HNCAD.Guard.dll",
@@ -142,8 +142,8 @@
                                  },
                                  {
                                      "path":  "HNCAD.dll",
-                                     "size":  6443520,
-                                     "sha256":  "FDF2FFC96C9B79B9BD6895864EFA0C074B3829A8CE8C112430D37A34DBB7E8DD"
+                                     "size":  6603264,
+                                     "sha256":  "8120933F6C10D81DB30524A28E72AE0245634AF349CF2D256028F29031EA2340"
                                  },
                                  {
                                      "path":  "HNCAD.Guard.dll",
@@ -189,31 +189,31 @@
               },
     "coreZip":  {
                     "net10":  {
-                                  "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.14/HNCAD_v2.0.14_core_net10.zip",
-                                  "size":  2459589,
-                                  "sha256":  "566CA221C7AE0DD97C5A387907FB4C4E511CCA5C5D65794A1FAD9462D0E466CB",
+                                  "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.15/HNCAD_v2.0.15_core_net10.zip",
+                                  "size":  2530054,
+                                  "sha256":  "4447FAA029DA12D70040EF8DD9A9D32AF1A08AF0CB30EF58C12E5235747154E1",
                                   "files":  [
                                                 "HNCAD.deps.json",
                                                 "HNCAD.dll"
                                             ]
                               },
                     "net8":  {
-                                 "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.14/HNCAD_v2.0.14_core_net8.zip",
-                                 "size":  2452727,
-                                 "sha256":  "B3D36E93B4783DA724EE94988B8E5C248FFE027F13CD5D9444DD4887BEB54DBA",
+                                 "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.15/HNCAD_v2.0.15_core_net8.zip",
+                                 "size":  2525772,
+                                 "sha256":  "EF5F05935F3D2A36C364552D01772470601017E4C93ADAC1D9257A554EFFB200",
                                  "files":  [
                                                "HNCAD.deps.json",
                                                "HNCAD.dll"
                                            ]
                              },
                     "net472":  {
-                                   "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.14/HNCAD_v2.0.14_core_net472.zip",
-                                   "size":  2348844,
-                                   "sha256":  "5D0267CC200942AF33EDDE4162E55F3160DCDDB17962D6CB6150A4DA6532BA32",
+                                   "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.15/HNCAD_v2.0.15_core_net472.zip",
+                                   "size":  2417773,
+                                   "sha256":  "32A43338771A1C3F93BCF5E54C8985FFB44A320C4E8A990BAAA8095F308AE66A",
                                    "files":  [
                                                  "HNCAD.dll"
                                              ]
                                }
                 },
-    "notes":  "HNCAD v2.0.14 — DANH SÁCH CẬP NHẬT\r\n\r\nDầm có dầm phụ gác\r\n- Nhập vị trí và tiết diện dầm phụ cho từng nhịp trong thẻ Cốt đai, ví dụ 2100:220x400; 4200:220x400 (khoảng cách từ trục gối trái tới tim dầm phụ, rộng x cao).\r\n- Bản vẽ thể hiện dầm phụ, đai treo hai bên bước 50 mm, kích thước vị trí; số đai treo cộng vào bảng thống kê và khối lượng.\r\n- Số đai treo mỗi bên do người dùng nhập theo kết quả tính. Vị trí hoặc kích thước chưa hợp lý thì có cảnh báo.\r\n\r\nĐoạn nối thép cột\r\n- Cột, móng vẽ mới mặc định lấy đoạn nối theo thép chịu kéo, TCVN 5574:2018. Vẫn chọn được chịu nén cho cột, sửa được hệ số cho móng; lựa chọn được ghi nhớ cho lần sau.\r\n- Bản vẽ đã có giữ nguyên đoạn nối cũ.\r\n\r\nBản hầm, bè và đài cọc dày từ 700 mm\r\n- Nhập được lưới thép giữa theo hai phương: số lưới, đường kính, bước. Nút Lấy lưới giữa theo TCVN 5574:2018 điền sẵn theo mục 10.4.14.\r\n- Lưới giữa có trên mặt cắt, thẻ thép và bảng thống kê. Chưa đủ thì hộp thoại nhắc cho đến khi đạt.\r\n- Dữ liệu nạp từ HNStructural tự có lưới giữa khi bản dày từ 700 mm.\r\n- Bản hầm có thép lớp 2: thanh lớp 2 bị cắt tại lỗ mở được thống kê theo từng đoạn.\r\n\r\nDầm mái xiên (HN_DAMCHEO)\r\n- Quét qua các bóng trục trên mặt cắt để lấy tên trục và nhịp, không phải gõ tay.\r\n- Bấm đầu dầm, chỗ gãy (nếu có), cuối dầm theo độ xiên: phần mềm tự nhận dầm một dốc, chữ A, chữ V, có đoạn bằng hoặc vươn hai đầu, kèm chênh cao và đoạn vươn. Dùng được cả khi sửa dầm đã vẽ."
+    "notes":  "HNCAD v2.0.15 — DANH SÁCH CẬP NHẬT\r\n\r\nKiểm hồ sơ trước khi gửi (HN_KIEMHS, phím tắt KHS)\r\n- Đọc bản vẽ đang mở, cả Model và các layout, rồi liệt kê chỗ cần sửa. Bấm vào một dòng là màn hình tới đúng chỗ đó. Phần mềm chỉ đọc, không tự sửa bản vẽ.\r\n- Tệp tham chiếu và ảnh bị thiếu, chưa nạp hoặc đang dùng đường dẫn cố định.\r\n- Kích thước gõ tay khác với hình đo được.\r\n- Trùng số bản vẽ, thiếu số trong dãy, trùng tên bản vẽ; khung tên còn chữ mẫu hoặc sót tên công trình khác.\r\n- Bảng thống kê thép: số thanh, tổng dài, khối lượng từng hàng và hàng tổng. Đọc được cả bảng không do HNCAD lập.\r\n- Số cấu kiện trong bảng thép so với số lần ghi tên trên mặt bằng.\r\n- Danh sách lưu được ra tệp CSV. Nút lệnh nằm ở bước Kiểm tra trước khi in của bảng Quy trình.\r\n\r\nTường chắn đất: mái dốc, động đất, lớp đất yếu\r\n- Mặt đất dốc sau tường: nhập góc dốc, phần mềm tính áp lực đất theo TCVN 9362:2026, vẽ mái dốc trên mặt cắt và hình xem trước.\r\n- Động đất: nhập agR và loại nền, tính theo TCVN 9386-2 và TCVN 9362:2026. Kiểm trượt, lệch tâm, sức chịu tải của nền, thép thân, bản đáy, chân khay.\r\n- Lớp đất yếu dưới đáy móng: kiểm cường độ và sức chịu tải của lớp dưới, tính lún theo hai lớp.\r\n- Trượt sâu theo cung tròn: phần mềm tự tìm cung nguy hiểm nhất.\r\n- Ô không dùng đến thì khoá lại. Chưa tìm được kích thước đạt thì nêu rõ mục còn vướng và cách xử lý.\r\n- Thuyết minh Excel có thêm trang 8_BoSung, công thức sống, mỗi dòng ghi nguồn.\r\n\r\nỔn định\r\n- Các lỗi nhỏ trước đây bỏ qua nay được ghi vào nhật ký %APPDATA%\\HNCAD\\loi_nho.txt để gửi kèm khi cần hỗ trợ.\r\n- Bảng thép, bảng cấu kiện có chỗ không đọc được thì báo ngay trên dòng lệnh.\r\n- Bộ cài có chế độ cài im lặng cho phòng máy: HNCAD_Setup_v2.0.15.exe /VERYSILENT."
 }
