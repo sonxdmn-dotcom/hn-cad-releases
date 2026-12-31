@@ -1,13 +1,13 @@
 {
-    "version":  "2.0.16",
-    "tag":  "hncad-v2.0.16",
-    "releasedAtUtc":  "2026-12-29T10:48:17Z",
-    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.16/HNCAD_Setup_v2.0.16.exe",
-    "setupSha256":  "47E06E77462C41B513B3172C4ED3B35B8572BE534CF4295AC37EDE518C69C01C",
-    "setupSize":  27068416,
-    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.16/HNCAD_v2.0.16_Bundle.zip",
-    "bundleSha256":  "D132D610B7E84D78AF3AB1F7B3703638B6C32AE193EE674AA426509E06BC0227",
-    "bundleSize":  27036137,
+    "version":  "2.0.42",
+    "tag":  "hncad-v2.0.42",
+    "releasedAtUtc":  "2026-12-31T03:44:00Z",
+    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.42/HNCAD_Setup_v2.0.42.exe",
+    "setupSha256":  "AF8F377B619DB925C3E7466CDF60160994E0F7252CF15BD848B1B31879F70578",
+    "setupSize":  27900416,
+    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.42/HNCAD_v2.0.42_Bundle.zip",
+    "bundleSha256":  "6FC10213E15F665E6F968D3551D717358850D9CB42F6AFEC80F584E0D23320D7",
+    "bundleSize":  27868500,
     "minAcad":  "2019",
     "files":  {
                   "net10":  [
@@ -39,12 +39,12 @@
                                 {
                                     "path":  "HNCAD.deps.json",
                                     "size":  4577,
-                                    "sha256":  "D5FEBB442BD5FBA84285FFE042D30AC1FC2AF37C91C84B240A1D3CDB7CA18597"
+                                    "sha256":  "F8DDA067D0F979060860C08F8668DBA1951BC2477F47500CBE91E34340623711"
                                 },
                                 {
                                     "path":  "HNCAD.dll",
-                                    "size":  7055360,
-                                    "sha256":  "751E0B4AB5E22886B977405A9D7A8C9FD3FCF7510CE529D2EDCA7E878DBCC132"
+                                    "size":  7789056,
+                                    "sha256":  "E5D6A3213A54E8A58D2ABABC03B6F897D505560BFE2CC09AEC1ABC6D1100E452"
                                 },
                                 {
                                     "path":  "HNCAD.Guard.dll",
@@ -91,12 +91,12 @@
                                {
                                    "path":  "HNCAD.deps.json",
                                    "size":  4575,
-                                   "sha256":  "BC552FB3B9F82F5776677DDAD56167B06713E74880BB00D4D72158CA4EAE0FE9"
+                                   "sha256":  "0759C4D2F487681C8DAE9530CB9A12BB9E28E6564DF07F679D5C8D859146B4C9"
                                },
                                {
                                    "path":  "HNCAD.dll",
-                                   "size":  7044096,
-                                   "sha256":  "1665DADE0C52BE37D10B5C898D63039329AA5B5DC600B0D23B0CFF6D8962B1FC"
+                                   "size":  7777280,
+                                   "sha256":  "47C5EFCCBDB3880709031CEC0D8474E5C1971BE45C4064C233273A1CF724CA87"
                                },
                                {
                                    "path":  "HNCAD.Guard.dll",
@@ -142,8 +142,8 @@
                                  },
                                  {
                                      "path":  "HNCAD.dll",
-                                     "size":  6616576,
-                                     "sha256":  "345F98346F09878C94EEA2A0E175FA7EF4183AD02D6CAAF4C62C03A6A21F3917"
+                                     "size":  7314944,
+                                     "sha256":  "5C7287371D3A5B4D99BF3FF00556CD000191DC2AF46A542DB1831F29373E46ED"
                                  },
                                  {
                                      "path":  "HNCAD.Guard.dll",
@@ -189,31 +189,31 @@
               },
     "coreZip":  {
                     "net10":  {
-                                  "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.16/HNCAD_v2.0.16_core_net10.zip",
-                                  "size":  2533789,
-                                  "sha256":  "2374A4049757CBA00FE35E9FD04D71B1B6711AB934EDE9441FEBAF1BD3C240DA",
+                                  "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.42/HNCAD_v2.0.42_core_net10.zip",
+                                  "size":  2816485,
+                                  "sha256":  "315FB3A9E5590C2AE2B1DC2C2A2E6533DB17AD7F7E318278890F7558CFC3D0B0",
                                   "files":  [
                                                 "HNCAD.deps.json",
                                                 "HNCAD.dll"
                                             ]
                               },
                     "net8":  {
-                                 "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.16/HNCAD_v2.0.16_core_net8.zip",
-                                 "size":  2530531,
-                                 "sha256":  "CC2088EF1C3506F3029400CCAB82ADC0A2AFE3781CE949C2AB2EC14954AC0563",
+                                 "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.42/HNCAD_v2.0.42_core_net8.zip",
+                                 "size":  2812313,
+                                 "sha256":  "F2FFBE47D80351364E754B6887ED6D3FC9EC4315D9D91F6243E2849832DDD996",
                                  "files":  [
                                                "HNCAD.deps.json",
                                                "HNCAD.dll"
                                            ]
                              },
                     "net472":  {
-                                   "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.16/HNCAD_v2.0.16_core_net472.zip",
-                                   "size":  2423382,
-                                   "sha256":  "835FA33078BDCB1609F8DB1FB03FDBD93F54B7DEAA19798BCD58F15E0973B7BE",
+                                   "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.42/HNCAD_v2.0.42_core_net472.zip",
+                                   "size":  2691267,
+                                   "sha256":  "FE4BFE63010EF2392D26A329421342A41BE5596290DDB05B0018CF8CE16AA786",
                                    "files":  [
                                                  "HNCAD.dll"
                                              ]
                                }
                 },
-    "notes":  "HNCAD v2.0.16 — DANH SÁCH CẬP NHẬT\r\n\r\nMặt bằng dầm: vị trí dầm biên, cột biên (HN_MB_DAM)\r\n- Dầm biên: chọn Theo tim trục hoặc Mép ngoài phẳng mép ngoài cột.\r\n- Cột biên: chọn Giữ như mặt bằng quét hoặc Mép ngoài cột cách trục một khoảng tự nhập. Nhập 0 thì mép cột trùng trục.\r\n- Mặc định giữ tim trục như các bản trước. Dự án cũ mở lại không thay đổi.\r\n- Áp dụng cho cột biên ở mọi tầng, cột trong giữ nguyên. Các tầng khác tiết diện cột vẫn thẳng mép ngoài.\r\n- Đổi tiết diện cột biên thì mép ngoài đứng yên, tim cột dời theo.\r\n- Chọn lại như cũ thì cột và dầm về đúng vị trí ban đầu.\r\n- Cách dùng: chọn xong bấm Tự động dựng hệ Dầm. Tầng khác đã có dầm thì mở tầng đó và dựng lại dầm."
+    "notes":  "HNCAD v2.0.42 — DANH SÁCH CẬP NHẬT\r\n\r\nMới\r\n- Bản shop dầm vẽ liền dưới mặt đứng: từng đoạn thép có mã 1a, 1b, chiều dài cắt, đoạn bẻ, chỗ nối, vùng nối gạch chéo và hình từng loại đai. Chọn “Vẽ kèm shop” trong bảng vẽ dầm. Bảng cắt cây 11,7 m lấy đúng các đoạn này.\r\n- Bản shop cột vẽ bên phải mặt đứng, cùng cao độ: nhóm nối thấp, nhóm nối cao, mã đoạn từng tầng, chiều dài cắt, chiều dài nối.\r\n- Bản shop móng đơn, móng đôi, đài cọc: tách từng số hiệu đúng tỷ lệ, cốt đai có kích thước phủ bì.\r\n- Bản shop cầu thang, vách, tường chắn, dầm xiên: từng số hiệu đúng tỷ lệ, xếp theo nhóm, ghi đoạn bẻ và chiều dài cắt, kèm bảng cắt thép.\r\n- Hình xem trước dầm, cột, móng đơn, móng đôi, đài cọc, móng băng lấy thẳng từ phần vẽ ra AutoCAD: nhập số nào hình đổi theo số đó. Lăn chuột phóng to. Bảng móng, dầm mái xiên, cầu thang, vách, đáy và nắp hầm, tường chắn, lanh tô cũng có hình này; bấm vào số trên hình thì mở đúng ô để sửa.\r\n- Bấm vào nhịp trên hình để mở bảng của nhịp đó: cốt đai và đai gia cường, dầm giao, cột cấy, giật cấp, sàn hai bên.\r\n- Đai gia cường chọn riêng từng nhịp: đai C, đai vuông, đai U, đai U kẹp đai C, đường kính và bước riêng.\r\n- Bảng “Neo, cắt và nối thép dầm” có hình minh họa, nhập theo d hoặc mm, lưu thành mẫu cho từng công trình.\r\n- Giật cấp mặt trên dầm từng nhịp; đai treo và thép vai bò riêng từng chỗ dầm giao, cột cấy.\r\n- Nạp dầm từ mặt bằng tự nhận chỗ dầm giao và cột cấy để đặt đai treo.\r\n- Cột: nhập chỗ bắt đầu nối, khe hở hai mối nối, vùng đai dày chân và đầu cột theo d hoặc mm; vẽ kèm cổ cột và thép chờ khi bản vẽ móng không có cổ cột.\r\n- Vẽ xong chi tiết móng thì đặt luôn mặt bằng móng lên mặt bằng kết cấu tại các cột cùng loại.\r\n- Bảng tiên lượng (lệnh HN_TIENLUONG, gõ tắt TLG): quét chọn cấu kiện, phần mềm tách bê tông, ván khuôn, cốt thép có diễn giải dài, rộng, cao; nhập mã hiệu định mức một lần, lần sau tự điền; xuất Excel hoặc vẽ bảng ra bản vẽ.\r\n- Rê chuột vào ô nhập, nút bấm nào cũng có dòng chỉ dẫn. Chữ trên các bảng dùng tiếng Việt.\r\n- Vẽ dầm kiểu gọn: thép chủ và thép tăng cường ghi chung một đường gióng, vạch cắt vàng, mỗi vùng đai ghi đủ số lượng, mặt cắt ngang gọn. Chọn lại được kiểu cũ trong bảng vẽ dầm.\r\n- Bảo vệ đầu dầm: mục riêng trong bảng vẽ dầm, mặc định 50 mm để đầu thép dầm nằm phía trong thép dọc cột biên. Chiều dài thép và chiều dài neo tính theo số này. Dầm đã vẽ trước giữ nguyên.\r\n- Bộ nét thanh mảnh làm mặc định cho mọi bản vẽ: bê tông xanh lơ, đường gióng và kích thước xám mảnh, tiêu đề trắng. Ai đã tự chỉnh màu thì giữ nguyên. Chọn lại bộ nét cũ trong hộp Thể hiện, thẻ Layer.\r\n- Bóng trục mới: bốn nét ngắn quanh vòng tròn, tên trục rõ hơn. Dùng cho mọi cấu kiện.\r\n- Tùy chọn dấu ngắt thép cho lớp 2, lớp 3 và tùy chọn vẽ đủ từng thanh đai.\r\n- Hút nét từ bản vẽ mẫu: chỉ vào từng loại nét trong bản vẽ của công ty, phần mềm lấy màu, độ dày nét, kiểu chữ và kiểu dim. Nút nằm trong hộp Thể hiện, thẻ Layer.\r\n- Tên layer chữ thường (Kc_thep_chu) làm mặc định, tắt được trong hộp Thể hiện.\r\n- Gọi layer bằng phím tắt: NT nét thấy, NC nét cắt, NK nét khuất, NM nét mảnh, TC thép chủ, TD thép đai, NTR trục. Đang chọn sẵn đối tượng thì đối tượng chuyển sang layer đó. Sửa phím trong bảng Phím tắt.\r\n- Mặt cắt ngang dầm: tùy chọn vẽ trục và bóng trục, tùy chọn ghi tên dầm.\r\n- Bản vẽ shop dầm: gạch chéo vùng nối ưu tiên, ghi chiều dài đoạn thẳng và đoạn bẻ, báo mối nối nằm ngoài vùng ưu tiên.\r\n- Dầm: tùy chọn riêng cho thép dưới tại gối biên không bẻ lên; cảnh báo khi thép trên hoặc thép dưới không đủ chiều dài neo tại cột biên (TCVN 5574:2018, 10.3.5). Có nút chọn nhanh: thép trên neo vượt dầm xuống cột, thép dưới bẻ ngược lên. Kiểu neo sâu xuống cột lấy đủ chiều dài neo.\r\n- Lấy mặt bằng từ ETABS: chọn mô hình .edb hoặc .e2k, phần mềm lấy lưới trục, cao độ, cột, vách, dầm, sàn từng tầng, vẽ mặt bằng kết cấu và ghi vào dự án để vẽ chi tiết. Nút “Lấy từ ETABS” trong bảng MB dầm KT, hoặc lệnh HN_LAYETABS.\r\n- Thống kê thép theo hạng mục: lệnh TK thép, chọn HangMuc. Mỗi hạng mục một bảng: móng, giằng móng, cột, dầm từng cốt, sàn từng cốt, cầu thang, lanh tô. Bảng dài tự chia phần cho vừa khổ giấy đang dùng.\r\n- Hút thép: vẽ thanh thép bằng polyline trong khung cấu kiện, phần mềm tự nhận tên cấu kiện, số hiệu kế tiếp, tính chiều dài cắt và đưa vào bảng thống kê. Dạng thép mới được lưu vào thư viện để dùng lại.\r\n- Vẽ cột: nạp cột từ mặt bằng kiến trúc đã quét, đủ tên, số lượng, tiết diện và chiều cao từng tầng.\r\n- Vẽ dầm: khai được tim cột lệch trục. Dầm nạp từ mặt bằng ghi kích thước nhịp theo trục, cột vẽ đúng chỗ lệch.\r\n\r\nSửa\r\n- Bản shop sàn: khung tên các tờ không còn đè lên nhau.\r\n- Bản vẽ hệ inch: nét gạch chéo, bê tông lót không còn dày thành mảng đặc.\r\n- Sửa thép của dầm dài hơn một cây thép: các đoạn cùng số hiệu, mặt cắt và bảng thống kê cùng đổi theo.\r\n- Móng đơn kích thước nhỏ: số kích thước và số hiệu thép không còn nằm đè lên nhau.\r\n- Trọn bộ hồ sơ vẽ đủ thép sàn khi tên tầng trong số liệu tính không có dấu.\r\n- Bản vẽ mới lưu lần đầu mở đúng dự án của bản vẽ đó.\r\n- Dựng dầm từ mặt bằng kiến trúc: tách dầm đúng hai bên khe lún, không đặt dầm qua khoảng sân, bỏ các phần nhô trang trí nhỏ.\r\n- Cột cùng tiết diện mang cùng một tên ở mọi tầng khi quét mặt bằng.\r\n- Xóa dầm trên mặt bằng thì ô sàn tương ứng cũng mất theo.\r\n- Câu nhắc lệnh hiển thị đủ dấu tiếng Việt.\r\n- Thép mũ tại gối giữa kéo dài theo nhịp lớn hơn ở hai bên gối. Cạnh nhịp dài, thép mũ chạy suốt qua nhịp ngắn khi cần.\r\n- Dầm phụ thêm trên mặt bằng tự chia nhịp tại dầm chính và ngắt tại khe lún.\r\n- Chép mặt bằng dầm từ tầng dưới giữ nguyên cột đã quét của tầng đang làm, tên dầm đổi theo tầng.\r\n- Dầm nạp từ HNStructural: thép chung chạy suốt, nhịp cần nhiều hơn hẳn vẽ thêm thanh tăng cường riêng.\r\n- Mặt bằng dầm có thêm tỉ lệ từ 1:50 đến 1:250. Bật “Kèm khung tên tự động khi vẽ” thì phần mềm chọn tỉ lệ vừa khổ giấy, bọc khung tên và đánh số tờ.\r\n- Chép mặt bằng dầm lên tầng trên: bỏ các dầm chỉ được đỡ bởi cột dừng ở tầng dưới, như mái sảnh.\r\n- Quét mặt bằng tường thu hồi, xà gồ nhận đúng là mái.\r\n- Mặt bằng dầm: nút “Xuất mọi tầng” vẽ mặt bằng của tất cả các tầng trong một lần chọn điểm. Nhấn “Lưu vào Dự án” xong bảng vẫn mở để làm tiếp.\r\n- Quét cao độ tầng giữ lại mốc móng đã có trong dự án.\r\n- Quét móng băng, móng đơn, móng đôi, đài cọc, dầm từ mặt bằng: quét theo chiều nào cũng lấy đủ đường trục đi qua cột. Móng băng ghi tên cột theo nhãn trên mặt bằng.\r\n- Móng đơn, móng băng, móng đôi: cảnh báo khi lớp bảo vệ dưới 40 mm. Móng băng cảnh báo khi cao độ mặt đất tự nhiên thấp hơn đáy móng.\r\n- Chia dầm tự động đặt các đoạn mới tránh những tờ đã có khung tên.\r\n- Hình xem trước cột nhiều tầng ghi cao độ theo tên sàn.\r\n- Móng băng: thêm ô “Trục lệch tim dầm móng” cho móng sát khe lún, ranh đất; bản vẽ ghi kích thước hai bên trục.\r\n- Cấu kiện tách ra nhiều tờ: tiêu đề nằm đúng tờ có hình của nó.\r\n- Móng băng: quét móng tiếp theo thì thép cổ cột lấy theo tên và tiết diện cột đã khai trước đó.\r\n- Quét móng: có thể nhấn chọn từng cột trên mặt bằng, đường trục được lấy tự động.\r\n- Giằng móng nạp từ mặt bằng lấy lớp bảo vệ của dầm móng.\r\n- Trục sát khe lún: nhận đúng tên trục và độ lệch cột khi lấy móng, dầm từ mặt bằng.\r\n- Vẽ tất cả dầm trong danh sách: dầm vừa khổ giấy được xếp chung tờ, dầm dài để riêng để chia đoạn.\r\n- Thống kê thép theo hạng mục: chọn HangMuc là đặt bảng ngay.\r\n- Chia dầm: chọn nhiều dầm một lần, dầm dài hơn khổ giấy được tự chia và các đoạn được xếp vào tờ.\r\n- Vẽ tất cả loại cột: mặt đứng tự hạ tỉ lệ cho vừa khổ giấy, các cột được xếp chung tờ.\r\n- Thép sàn lấy từ mặt bằng: tự hạ tỉ lệ cho vừa khổ giấy và đóng khung tên.\r\n- Tường chắn: cho phép tường không có bản gót (mặt sau sát ranh đất). Thép mặt chịu đất bẻ về phía mũi, kiểm chiều dài neo, chiều dài nối và thép dưới bản đáy tại góc chân tường; thuyết minh Excel có đủ công thức và nguồn.\r\n- Tường chắn: kiểm thêm chiều dài neo thép đứng mặt trong vào bản đáy cho mọi tường.\r\n- Vẽ cả danh sách: khi trùng tên với cấu kiện đã có, chọn một lần cho tất cả.\r\n- Thép sàn: phím tắt chọn tầng đúng theo tên tầng (Tầng 3 là T3, Mái là M).\r\n- Tường chắn: thêm hình “Không gót” để chọn nhanh; ghi chú thép nằm ngoài tầng lọc đá, không lặp hàng kích thước chân khay.\r\n- Các hộp phụ (thuyết minh tường, áp dụng thép, chọn dạng sê nô) dùng cùng giao diện và đóng được bằng phím Esc.\r\n- MC sàn: chọn điểm ngoài mặt bằng thì phần mềm mời chọn lại; câu nhắc gọn, tên mặt cắt không lặp chữ.\r\n- Cầu thang: tự hạ tỉ lệ cho vừa khổ giấy, đóng khung và xếp bản thang, dầm chung tờ.\r\n- Lanh tô: bấm hai mép cửa, phần mềm tự cộng đoạn gối lên tường mỗi bên. Nhiều cửa dài khác nhau thì lấy cửa dài nhất và nhắc tách tên.\r\n- Bảng Kiểm hồ sơ và bảng xem lại kết quả nhận diện mặt bằng hiện đủ nội dung.\r\n- Đánh số bản vẽ: tự nhận khung tên HNCAD ở mọi khổ giấy, điền sẵn ô ký hiệu và tên bản vẽ.\r\n- Khung tên: nhập tên công trình, hạng mục một lần cho mọi tờ trong bảng Đánh số bản vẽ. Tờ vẽ thêm tự mang cùng thông tin.\r\n- Kiểm hồ sơ: đọc đúng từng bảng thép khi nhiều bảng xếp chồng lên nhau.\r\n- Vẽ lại cầu thang: không còn hỏi gom bản thang với dầm của chính thang đó.\r\n- Xuất Excel bảng thép ra tệp .xlsx có công thức: trang chi tiết theo hạng mục, trang tổng hợp theo đường kính và nhóm đường kính.\r\n- Lấy dầm từ mặt bằng thì tên trục và độ lệch tâm tự điền cho mặt cắt ngang.\r\n- Ô “Vẽ kèm shop” trong bảng vẽ dầm; sửa dầm thì bản shop cũ được ghi chú cần vẽ lại.\r\n- Đai mặt cắt dầm bo góc theo thanh dọc, hai đầu ôm thanh góc.\r\n- Đai C chọn móc 180°, 135° hoặc một đầu 90°, một đầu 135° trong bảng Lớp bảo vệ.\r\n- Mặt bằng kết cấu ghi ký hiệu cao độ và chiều dày sàn.\r\n- Bảng Lớp bảo vệ và vật liệu làm gọn: cột trái khai cho từng công trình, cột phải quy cách chung đặt một lần.\r\n- Nhập chiều dài móc đai: 8 là 8d, 60 là 60 mm; ngắn hơn mức tối thiểu thì cảnh báo.\r\n- Móc đai C chọn riêng ở bảng dầm, cột, vách, móng băng.\r\n- Chấm thép ở mặt cắt to, dễ nhìn hơn khi in.\r\n- Bảng Lớp bảo vệ và vật liệu có thêm quy cách dầm: thép trên không neo xuống cột, thép dưới không bẻ, đoạn bẻ tối thiểu, neo cốt giá, thể hiện đai, tên dầm ở mặt cắt, móc ngắt đầu thép, bo tròn góc bẻ.\r\n- Vùng nối thép dọc dầm và điểm cắt thép gia cường nhập theo hệ số nhịp, đúng chỉ dẫn kỹ thuật từng công trình. Vùng nối lấn vào vùng chịu kéo thì cảnh báo.\r\n- Bộ số bẻ, nối, cắt thép dùng chung cho bản vẽ, thống kê và shop: cổ chai, coupler, chiều dài cây thép, đoạn cắt ưu tiên, đoạn ngắn nhất, khoảng cách nối so le.\r\n- Chỗ dầm giao và cột cấy: đai treo đặt theo số đai, theo vùng b + 2h, b + h, b + 2h1 hoặc tính theo phản lực dầm phụ (TCVN 5574:2018, 10.4.12); tùy chọn thép vai bò.\r\n- Quy cách lưu kèm từng bản vẽ, làm nhiều công trình không lẫn số của nhau.\r\n- Bản vẽ shop dầm: mối nối ghi dạng 35d=630, ghi khe hở giữa hai mối nối so le; khe nhỏ hơn 0,3 lần chiều dài nối thì báo (TCVN 5574:2018, 10.3.6.2).\r\n- Đổi được ký hiệu phi theo nhóm đường kính và ký hiệu khoảng cách trên bản vẽ.\r\n- Mặt bằng kết cấu dựng trong HNStructural chuyển thẳng sang HNCAD: lệnh HN_LAYETABS, nút “Nạp từ HNStructural”, không cần mô hình ETABS.\r\n- Lấy mặt bằng từ ETABS vào dự án có khai lớp hoàn thiện: cao độ tầng giữ đúng cốt hoàn thiện.\r\n- Thép dọc cột: chiều dài cắt không đổi theo tỉ lệ bản vẽ, đoạn bẻ cổ chai lệch một đường kính, dốc 1:6.\r\n- Khoảng trừ uốn góc 30, 45, 60 độ lấy 0,35d; 0,5d; 0,85d.\r\n- Bản vẽ hệ inch: mẫu tô bê tông mặt cắt lanh tô, dầm thang hiện đúng cỡ.\r\n- Lấy mặt bằng từ ETABS: đọc thêm mô hình ETABS 9, ô sàn tựa vách, sê nô, sàn không dầm; phần sàn chưa thành ô có báo diện tích.\r\n- Phím tắt: trả DCO, CT về lệnh AutoCAD. Kích thước định vị cột dùng DCOT, đổi được trong HN_PHIMTAT. Bảng phím tắt bổ sung 9 lệnh và báo tên lệnh AutoCAD bị trùng."
 }
