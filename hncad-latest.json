@@ -1,13 +1,13 @@
 {
-    "version":  "2.0.43",
-    "tag":  "hncad-v2.0.43",
-    "releasedAtUtc":  "2026-12-31T11:30:14Z",
-    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.43/HNCAD_Setup_v2.0.43.exe",
-    "setupSha256":  "5A482ADC6F95952CB0CDD23D90934AE552098CF51FD240E5E56F332B371E6188",
-    "setupSize":  28260864,
-    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.43/HNCAD_v2.0.43_Bundle.zip",
-    "bundleSha256":  "69F1DB85B3124DEC395FA12DAC7C9CB9A2FA5B96E968478C97C0BFFC4850B883",
-    "bundleSize":  28228573,
+    "version":  "2.0.44",
+    "tag":  "hncad-v2.0.44",
+    "releasedAtUtc":  "2027-01-01T05:56:42Z",
+    "setupUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.44/HNCAD_Setup_v2.0.44.exe",
+    "setupSha256":  "A5D32EDC552DB4078BDF067E4457C1B1ABBD57BC90CF40D4046F6A1D33477DF1",
+    "setupSize":  29211136,
+    "bundleZipUrl":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.44/HNCAD_v2.0.44_Bundle.zip",
+    "bundleSha256":  "E2ACD4A1EF1D254269C82AAE206512F386CB2DA617744C90AFFBD1196F61EF7B",
+    "bundleSize":  29178783,
     "minAcad":  "2019",
     "files":  {
                   "net10":  [
@@ -39,17 +39,22 @@
                                 {
                                     "path":  "HNCAD.deps.json",
                                     "size":  4577,
-                                    "sha256":  "B0E3C4B32426744508A0BE20706C1C64DD5D540472616F670A4E8A07E68221C6"
+                                    "sha256":  "A2AC690157263EFABCB262F0C61081CAA6D18E6378074EFEB3A87BF0106D4177"
                                 },
                                 {
                                     "path":  "HNCAD.dll",
-                                    "size":  8104960,
-                                    "sha256":  "E2A2843B59ED4BF26D9844582D232F40101344DFDF21B81DBEA7CB567DE34C03"
+                                    "size":  8936448,
+                                    "sha256":  "DF0FAAC43C261FC7FAC1A07A037D6B7A4ADE65BD32BDD5718ADE965837DFD2C7"
                                 },
                                 {
                                     "path":  "HNCAD.Guard.dll",
                                     "size":  122368,
                                     "sha256":  "2A1456BF314D87250F98518CF97209183AF7D22A90A2148F18608D063D8CE678"
+                                },
+                                {
+                                    "path":  "hncad-mcp.exe",
+                                    "size":  31744,
+                                    "sha256":  "084135F67E98788555ABF2905F535B4E7678E659B5DC17A30AE6BD899B6B7AC6"
                                 },
                                 {
                                     "path":  "RBush.dll",
@@ -91,17 +96,22 @@
                                {
                                    "path":  "HNCAD.deps.json",
                                    "size":  4575,
-                                   "sha256":  "EC6EC0B191A78783EAE0F42B61B563B7C0B25F0D28DFC6C91BC3BEC17A157478"
+                                   "sha256":  "28A11F091612FB38C0D3B29793616643CA8F2ABCF25868A23382B5D29FB3FE7B"
                                },
                                {
                                    "path":  "HNCAD.dll",
-                                   "size":  8093184,
-                                   "sha256":  "899DB4CF1FE567A84845366C72ACFAF6CA2CE7381384144E3C9A0D8F1B5E8872"
+                                   "size":  8924160,
+                                   "sha256":  "D4AAB8376EE11085A3B41F0E7BD8309772B0319F9FDF7B508D1BCD02FE60F103"
                                },
                                {
                                    "path":  "HNCAD.Guard.dll",
                                    "size":  122368,
                                    "sha256":  "2A1456BF314D87250F98518CF97209183AF7D22A90A2148F18608D063D8CE678"
+                               },
+                               {
+                                   "path":  "hncad-mcp.exe",
+                                   "size":  31744,
+                                   "sha256":  "084135F67E98788555ABF2905F535B4E7678E659B5DC17A30AE6BD899B6B7AC6"
                                },
                                {
                                    "path":  "RBush.dll",
@@ -142,13 +152,18 @@
                                  },
                                  {
                                      "path":  "HNCAD.dll",
-                                     "size":  7605760,
-                                     "sha256":  "FF0EB47AE403BECC583B33BE2667FB6BF2E4A1569E4BC95832A55BDB7389B905"
+                                     "size":  8387584,
+                                     "sha256":  "E9AD29F7CFFB117C00E60C92AF417C88FCEC1552455568D1C8EE229A5628B0E8"
                                  },
                                  {
                                      "path":  "HNCAD.Guard.dll",
                                      "size":  122368,
                                      "sha256":  "2A1456BF314D87250F98518CF97209183AF7D22A90A2148F18608D063D8CE678"
+                                 },
+                                 {
+                                     "path":  "hncad-mcp.exe",
+                                     "size":  31744,
+                                     "sha256":  "084135F67E98788555ABF2905F535B4E7678E659B5DC17A30AE6BD899B6B7AC6"
                                  },
                                  {
                                      "path":  "Microsoft.Bcl.HashCode.dll",
@@ -189,31 +204,34 @@
               },
     "coreZip":  {
                     "net10":  {
-                                  "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.43/HNCAD_v2.0.43_core_net10.zip",
-                                  "size":  2938913,
-                                  "sha256":  "02061C4694697E3ECF0A51FA76F6DA00AAB83B464DFF1B4992287AB3FC62D984",
+                                  "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.44/HNCAD_v2.0.44_core_net10.zip",
+                                  "size":  3260423,
+                                  "sha256":  "539D5CEF569FFDF7C3BF887C4B8ACE71121B89DC1894FDDD55EA892853BFAC75",
                                   "files":  [
                                                 "HNCAD.deps.json",
-                                                "HNCAD.dll"
+                                                "HNCAD.dll",
+                                                "hncad-mcp.exe"
                                             ]
                               },
                     "net8":  {
-                                 "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.43/HNCAD_v2.0.43_core_net8.zip",
-                                 "size":  2932223,
-                                 "sha256":  "BC18BCF608FB87BB97E436B0D6D7E19F145A248B8390116F679371503904A86C",
+                                 "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.44/HNCAD_v2.0.44_core_net8.zip",
+                                 "size":  3256074,
+                                 "sha256":  "96EA74B56BAAEB4961439524B0E61C29605E4D76C75DE0F135D3958592E4DDBB",
                                  "files":  [
                                                "HNCAD.deps.json",
-                                               "HNCAD.dll"
+                                               "HNCAD.dll",
+                                               "hncad-mcp.exe"
                                            ]
                              },
                     "net472":  {
-                                   "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.43/HNCAD_v2.0.43_core_net472.zip",
-                                   "size":  2809002,
-                                   "sha256":  "873B052ACE85EBCB84492395840F6319917C4D14827F0D6C71C90A5CE1078F41",
+                                   "url":  "https://github.com/sonxdmn-dotcom/hn-cad-releases/releases/download/hncad-v2.0.44/HNCAD_v2.0.44_core_net472.zip",
+                                   "size":  3113683,
+                                   "sha256":  "B5166B7C14D35F40F05A3DF9FB351076BE21D47B33C0A2E89EC5B507DD7C46F1",
                                    "files":  [
-                                                 "HNCAD.dll"
+                                                 "HNCAD.dll",
+                                                 "hncad-mcp.exe"
                                              ]
                                }
                 },
-    "notes":  "HNCAD v2.0.43 — DANH SÁCH CẬP NHẬT\r\n\r\nMới\r\n- Bảng vẽ dầm mới: danh sách dầm, thông số chung, hình đúng như bản vẽ và bảng nhập theo cột, nhịp nằm trên một trang. Gõ như Excel, chép dán hai chiều với Excel. Nhập được giật cấp, dầm phụ gác, đai gia cường, cốt giá riêng từng đoạn. Danh sách dầm lưu theo bản vẽ, mở lại sửa tiếp.\r\n- Đai gia cường gõ theo số thứ tự thanh, ví dụ U:3-4; C:2. Bảng ghi rõ vì sao thanh này neo thẳng, thanh kia phải bẻ ke.\r\n- Thẻ ghi chú thép đai chỉ đúng vào nét đai ở mọi cấu kiện; các vòng số trong một chồng thẳng cột, chữ không đè vòng số.\r\n- Nút “Lấy ETABS” trong nhóm Mặt bằng: lấy lưới trục, cao độ, cột, vách, dầm, sàn từ mô hình ETABS hoặc HNStructural.\r\n- Bảng Dự án đếm đúng số tầng, không tính móng và mái là tầng.\r\n- Quét mặt bằng kiến trúc: nhận được bản vẽ đặt bóng trục xa đường trục, cột vẽ chung lớp với tường và hình ốp, tường vẽ trên nhiều lớp. Mặt bằng dùng chung nhiều tầng (ví dụ TẦNG 2+3) ghi đủ các tầng, tầng chưa có trong dự án thì phần mềm hỏi thêm luôn.\r\n- Nhấn thép: một bảng cài đặt dùng chung cho cột, dầm, sàn, vách, cầu thang. Chọn dốc 1/4 đến 1/12 hoặc tự nhập, chọn nhấn hay không nhấn ở chỗ nối, mép nhấn cách mép nối.\r\n- Móc đai: đai bao và đai C chọn riêng 90°, 135°, 180° hoặc một đầu 90° một đầu 135°.\r\n- Bản tách thanh dầm, cột: các hàng thép cách đều, chỗ nối thể hiện đoạn nhấn, chiều dài thanh là kích thước thật.\r\n- Dầm giật cấp: ghi cao độ tại chỗ giật, nét sàn và nét dầm giao hạ theo.\r\n- Bảng vẽ dầm: chọn vẽ hay không vẽ móc ngắt đầu thép, bo tròn góc bẻ, khoảng cách ký hiệu cao độ và thẻ thép tới dầm.\r\n- Chiều dài nối vùng nén nhập riêng cho cột; làm tròn chiều dài neo, nối và điểm cắt theo số người dùng chọn; đai treo tại cột cấy rải theo vùng như dầm giao.\r\n- Nút “Xuất Excel” ghi đủ khối lượng bê tông, bê tông lót, ván khuôn và cốt thép theo từng loại cấu kiện, có diễn giải dài, rộng, cao từng cấu kiện. Bảng thống kê cốt thép nằm ở các trang sau. Nhấn Enter để lấy cả bản vẽ.\r\n- Nút “Tiên lượng” nằm sẵn trong nhóm Thống kê (gõ tắt TLG): sửa mã hiệu định mức, xuất Excel hoặc vẽ bảng ra bản vẽ. Nút “Kiểm đai” chuyển vào phần mở rộng của nhóm."
+    "notes":  "HNCAD v2.0.44 — DANH SÁCH CẬP NHẬT\r\n\r\nQuét mặt bằng (làm lại)\r\n- Người dùng tự quét: bấm nút Quét mặt bằng (thẻ HNCAD, nhóm Mặt bằng, gõ tắt QMB), bấm hai góc quanh mặt bằng hoặc mặt cắt cần lấy. Phần mềm vẽ khung, ghi ngay tên hình vừa nhận. Quét tiếp vùng khác bao nhiêu lần cũng được, quét nhầm thì gõ B để bỏ, nhấn Enter để xem bảng kết quả rồi bấm Nhận. Muốn lấy hết thì gõ T (toàn bản vẽ).\r\n- Quét cả mặt cắt nhà: lấy cao độ tầng, chiều dày sàn, tiết diện dầm theo trục. Mặt cắt ghi khác mặt bằng thì báo để chọn.\r\n- Không phải chọn lớp nét. Đọc được mặt bằng nằm trong khối, Xref, khối cắt khung; bóng trục hình elip; tên trục 1*, 14*; cột vẽ bằng bốn nét rời; bản vẽ theo mét, cm, xoay nghiêng; tên tầng gõ TCVN3, VNI, trệt, lầu, tầng 01, tầng 2+3.\r\n- Nhận tên trục thông minh: vẽ dầm, móng, sàn, cầu thang chỉ cần quét ngang qua các đường trục là có tên trục và nhịp, không phải quét tới bóng trục.\r\n- Dầm giao nhau: nhận ra dầm phụ gác vào, dầm chính đỡ, cột; chỗ chưa rõ có dấu ? để chọn.\r\n- Mặt bằng dầm: vẽ dầm từ nút qua nút có ô Cách nút; thêm dầm song song cách dầm có sẵn (gõ 2200, 2.2, 2m2 hoặc 2x1600), rê chuột chọn phía, kích thước hiện ngay trên hình. Thêm dầm mới thì tên dầm cũ giữ nguyên.\r\n\r\nTrợ lý\r\n- Vẽ nhiều dầm một câu từ mặt bằng đã quét, không cần số liệu tính toán. Ví dụ: vẽ dầm tầng 2 trục phương X thép chủ 4d18 tăng cường lớp 1 1d16. Xem hình, xem cảnh báo cấu tạo từng dầm rồi bấm vẽ; gõ thêm câu để sửa cả nhóm hoặc một dầm.\r\n- Kết nối AI: Antigravity, Claude, Cursor và phần mềm AI khác có hỗ trợ MCP dùng được HNCAD trong AutoCAD đang mở. Tắt sẵn; bật trong khung Trợ lý, nút Kết nối AI.\r\n\r\nCắt thép\r\n- Chia đoạn thép dầm ngay trên hình: kéo mối nối bằng chuột, thêm, bỏ, kéo rộng vùng được nối. Bản vẽ và bảng cắt thép lấy đúng cách chia đó. Mở từ bảng vẽ dầm hoặc nút Chia đoạn thép trong thẻ HNCAD Shop (gõ tắt SHCD).\r\n- Dời cho hết cây: dời mối nối trong vùng được nối để ghép vừa hết cây thép, phần dư gom thành đoạn dài còn dùng lại được. Làm cho một dầm hoặc cả danh sách. Không đổi chiều dài nối.\r\n- Thêm mối nối: mối nối rơi ra ngoài vùng được nối thì nhấn một nút, phần mềm thêm số mối nối ít nhất để vào đúng vùng.\r\n- Kho thép dư: lưu các đoạn còn dùng lại được, dán từ Excel, đợt sau lấy ra cắt trước.\r\n- Bảng tối ưu cắt thép: ghép ít cây hơn; nhấn đúp một dòng để phóng tới đúng thanh đó trên bản vẽ.\r\n\r\nDầm\r\n- Bấm dấu ▾ ở ô gối để đổi thành Cột, Dầm chính đỡ, Dầm phụ gác, Cột cấy hoặc Vạch chia, chiều dài dầm giữ nguyên. Gõ tay được: D300x600.\r\n- Thêm hàng Dày sàn cho từng nhịp (150 là hai bên, 150/120 là trái/phải, 0 là không có sàn). Mặt đứng ghi cao độ mặt sàn ở nhịp có sàn hạ.\r\n- Lời báo khe hở cốt thép ghi rõ nhịp, thanh nào, thiếu bao nhiêu, dầm cần rộng bao nhiêu, nhịp giống nhau gộp một dòng; nút Chuyển thép sang lớp 2 xếp lại, giữ nguyên số thanh.\r\n- Ghi thép dầm lên mặt bằng (nút Thép lên MB, gõ tắt TMB). Sửa dầm thì chữ đổi theo, nhấp đúp vào chữ để mở đúng dầm.\r\n- Mặt cắt ngang ghi chú sát tiết diện, vòng số hiệu thẳng cột; góc uốn thép ở mặt cắt dọc vẽ nhỏ gọn hơn; bản tách thanh giãn đều. Chỉnh trong bảng Neo, cắt, nối thép.\r\n- Lựa chọn đánh số hiệu riêng cho các thanh giống nhau nằm ở chỗ khác nhau. Mặc định vẫn gộp.\r\n\r\nMóng băng\r\n- Dầm móng nằm giữa trụ; trục ở mép trụ vẽ lệch ra và có kích thước định vị; chọn được theo tim trụ, theo trục hoặc nhập số lệch.\r\n- Mặt cắt ngang ghi chú hai bên, không đè cánh vát; đường đất tự nhiên tự tránh hàng kích thước và thẻ thép; mặt bằng đặt thẻ thép gọn trong cánh móng.\r\n- Ghi số đai từng vùng. Vùng đai dày dài hơn một phần tư nhịp thì số đai trong bảng thống kê tính theo đúng vùng vẽ trên hình.\r\n\r\nChung\r\n- Ký hiệu mặt cắt, tên hình, đầu chỉ, góc uốn thép của mọi cấu kiện và bản tách thanh vẽ cùng một kiểu với dầm; số mặt cắt, ký hiệu cao độ, số kích thước, tên dầm trên mặt bằng tự tìm chỗ trống, không đè chữ khác.\r\n- Mọi ô nhập, nút bấm có dòng nhắc tiếng Việt khi rê chuột.\r\n- Nút trên thanh tiêu đề đổi nền hình xem trước đen hoặc trắng, bảng nhập giữ nguyên màu; mọi bảng dùng chung một lựa chọn.\r\n- Bảng thống kê thép chọn thứ tự thanh theo số hiệu, theo đường kính rồi hình dạng rồi chiều dài, hoặc thép thẳng riêng một nhóm.\r\n- Vẽ trọn bộ hồ sơ từ HNStructural: ghi rõ tên công trình, giờ tính trước khi vẽ. Bản vẽ chưa có dự án thì lấy lưới trục, cao độ tầng, cột, dầm, ô sàn thẳng từ số liệu HNStructural.\r\n- Sửa lỗi chép cột, móng băng làm mất kiểu nối và hệ số nối thép cột."
 }
